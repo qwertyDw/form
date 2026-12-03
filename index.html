@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="logo">
+            <p id="logo"><img src="odin-lined.png" alt="logo">ODIN</p>
+            <p id="honor">Photo by <a href="">Halie West</a> on <a href="">Unsplash</a></p>
+        </div>
+        <div class="sign-up">
+            <div class="header">
+                <div class="message">
+                    This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <span style="font-style: italic;">now</span> to get started.
+                    <p>You <span style="font-style: italic;">know</span> you want to</p>
+                </div>
+            </div>
+            <div class="form">
+                <p style="font-size: 20px; font-weight: bold; margin: 0;">Let's do this!</p>
+                <form action="#">
+                    <div class="one">
+                        <label for="first-name">
+                            <p>FIRST NAME</p>
+                            <input type="text" id="first-name">
+                        </label>
+                        <label for="email">
+                            <p>EMAIL</p>
+                            <input type="email" id="email">
+                        </label>
+                        <label for="pass">
+                            <p>PASSWORD</p>
+                            <input type="password" id="pass" pattern="^(?=.*[A-Za-z])(?=.*\d).{8,}$">
+                        </label>
+                        
+                    </div>
+                    <div class="two">
+                        <label for="last-name">
+                            <p>LAST NAME</p>
+                            <input type="text" id="last-name">
+                        </label>
+                        
+                        <label for="phonenum">
+                            <p>PHONE NUMBER</p>
+                            <input type="tel" id="phonenum">
+                        </label>
+                        <label for="conf">
+                            <p>CONFIRM PASSWORD</p>
+                            <input type="password" id="conf" pattern="^(?=.*[A-Za-z])(?=.*\d).{8,}$">
+                        </label>
+                    </div>
+                </form>
+            </div>
+
+            <div class="footer">
+                <button style="font-weight: bold;">
+                    Create Account
+                </button>
+                <p>Already have an account? <a href="" style="color: #596D48;">Log in</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

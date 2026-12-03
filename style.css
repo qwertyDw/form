@@ -1,0 +1,118 @@
+@font-face{
+    font-family: "Logo";
+    src: url(font/Norsebold.otf) format("opentype"), url(font/Norse.otf) format("opentype"), sans-serif;
+}
+*{
+    box-sizing: border-box;
+    font-family: sans-serif, Courier, monospace;
+}
+html, body{
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+}
+.main{
+    display: flex;
+    flex-direction: row;
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-image: url(bckgrnd.avif);
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 35vw;
+    align-items: center;
+}
+img{
+    width: 100px;
+}
+#logo{
+    display: flex;
+    font-family: "Logo", sans-serif;
+    font-size: 100px;
+    width: 100%;
+    color: #FFFFFF;
+    justify-content: center;
+    background-color: rgba(0,0,0,0.5);
+    align-items: center;
+    padding: 10px 0;
+}
+#honor{
+    position: absolute;
+    bottom: 5px;
+    color: #FFFFFF;
+    font-size: small;
+}
+#honor a{
+    color: #FFFFFF;
+}
+.sign-up{
+    width: 65vw;
+    height: 100vh;
+    background-color: aliceblue;
+}
+.header{
+    height: 35vh;
+    padding: 45px;
+    position: relative;
+    font-weight: bold;
+    font-size: 20px;
+}
+.message{
+    position: absolute;
+    top: 90px;
+    width: 50vw;
+}
+.form{
+    height: 33vh;
+    background-color: #FFFFFF;
+    padding: 10px;
+    padding-left: 45px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+}
+form{
+    display: flex;
+}
+.two{
+    padding-left: 120px;
+}
+label p{
+    font-size: 10px;
+    margin-bottom: 0px;
+}
+input{
+    position: relative;
+    width: 240px;
+    height: 30px;
+    border: 1px solid #E5E7EB;
+    border-radius: 5px;
+}
+input:focus{
+    outline: none;
+    border: 2px solid rgb(6, 126, 211);
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+#pass:user-invalid{
+    border: 2px solid red;
+}
+#conf:user-invalid{
+    border: 2px solid red;
+}
+.footer{
+    padding: 45px;
+}
+.footer button{
+    padding: 10px;
+    width: 200px;
+    font-size: medium;
+    color: white;
+    background-color: #596D48;
+    border-radius: 10px;
+}
+button:hover{
+    cursor: pointer;
+}
